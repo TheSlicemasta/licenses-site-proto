@@ -138,5 +138,5 @@ NUXT_LEAD_WEBHOOK_URL="https://formspree.io/f/xxxxxxx" node .output/server/index
 
 ## Примечания
 
-- Требуется Node 20+ (проверено на 26) и pnpm. Скрипт сборки `esbuild` разрешён
+- Требуется Node 20+ (проверено на 26.14.0) и pnpm. Скрипт сборки `esbuild` разрешён
   в `pnpm-workspace.yaml` (`onlyBuiltDependencies`), иначе pnpm 10+ блокирует его.
