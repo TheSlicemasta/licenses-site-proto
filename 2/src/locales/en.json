@@ -1,0 +1,600 @@
+{
+  "nav": {
+    "licenses": "Licenses",
+    "services": "Services",
+    "pricing": "Pricing",
+    "faq": "FAQ",
+    "choose": "Which to Choose?",
+    "consult": "Get Consultation"
+  },
+  "hero": {
+    "badge": "COMMERCIAL PROPOSAL",
+    "audience": "For Partners",
+    "headline": "CRYPTO LICENSE\nIN 48 HOURS",
+    "location": "Company registration in Kutaisi Free Industrial Zone (KFZ), Georgia",
+    "sub": "An international structure for Virtual Assets, PSP, FinTech and Blockchain projects",
+    "details": [
+      "Binomarket LLC offers a comprehensive solution for company registration and licensing support in Kutaisi Free Industrial Zone (KFZ) for international operations in digital assets, payment services and financial technology.",
+      "The structure is designed for international businesses owned by non-residents and provides modern infrastructure for operating in the global market.",
+      "Binomarket LLC is the exclusive authorized partner of Kutaisi Free Industrial Zone (KFZ) for crypto license supervision and monitors all mandatory AML/Compliance procedures."
+    ],
+    "cta": "Get a Consultation",
+    "cta2": "Explore Packages"
+  },
+  "licenses": {
+    "title": "License Types",
+    "subtitle": "Compare the main crypto license types available in KFZ",
+    "cols": [
+      "Feature",
+      "CRYPTO",
+      "PSP",
+      "RWA",
+      "Factoring",
+      "Brokerage"
+    ],
+    "rows": [
+      [
+        "Core Activity",
+        "Exchange & custody of digital assets",
+        "Payment processing",
+        "Tokenization of real-world assets",
+        "Factoring & forfaiting",
+        "Order-based brokerage"
+      ],
+      [
+        "Min. Capital",
+        "$50,000",
+        "$100,000",
+        "$100,000",
+        "$75,000",
+        "$75,000"
+      ],
+      [
+        "Processing Time",
+        "2–3 months",
+        "3–4 months",
+        "3–4 months",
+        "2–3 months",
+        "2–3 months"
+      ],
+      [
+        "Annual License Fee",
+        "$5,000",
+        "$8,000",
+        "$8,000",
+        "$6,000",
+        "$6,000"
+      ],
+      [
+        "Target Companies",
+        "Exchanges, custodians, wallets",
+        "Fintechs, PSPs, gateways",
+        "RWA platforms, tokenization",
+        "Trade finance companies",
+        "Crypto brokers, trading platforms"
+      ],
+      [
+        "AML/KYC Required",
+        "✓",
+        "✓",
+        "✓",
+        "✓",
+        "✓"
+      ],
+      [
+        "Regulator",
+        "AFSA (KFZ)",
+        "AFSA (KFZ)",
+        "AFSA (KFZ)",
+        "AFSA (KFZ)",
+        "AFSA (KFZ)"
+      ]
+    ]
+  },
+  "forWhom": {
+    "title": "Who It's For",
+    "subtitle": "For businesses and projects in digital assets and payment technology",
+    "items": [
+      "Virtual Asset Service Provider (VASP)",
+      "Payment Service Provider (PSP)",
+      "OTC Crypto Exchange",
+      "Cryptocurrency exchange services",
+      "Blockchain projects",
+      "Web3 companies",
+      "Tokenization projects",
+      "FinTech companies",
+      "International payment services",
+      "Digital Asset Platform",
+      "Crypto Brokerage",
+      "Custody Services"
+    ]
+  },
+  "services": {
+    "title": "What's Included in Our Services",
+    "subtitle": "From company registration to ongoing operational support",
+    "items": [
+      "Company registration in KFZ — from 24 hours*",
+      "Guaranteed license issuance — 48 hours*",
+      "Opening bank accounts in USD EUR GBP GEL RUB CNY AED TRL",
+      "Ongoing AML support throughout the company’s operations",
+      "Preparation of the complete set of corporate documents",
+      "Licensing support",
+      "Legal support",
+      "Representation services if documents cannot be submitted in person"
+    ],
+    "note": "* provided the full set of documents is ready"
+  },
+  "fintechActivities": {
+    "title": "FINTECH Activities in KFZ",
+    "subtitle": "The following activities are available for licensing:",
+    "items": [
+      "Services for the exchange between virtual currencies and recognized currencies without gold cover",
+      "Buying and selling cryptocurrencies",
+      "Services for the transfer or exchange of virtual assets",
+      "Services for the custody and management of virtual assets, allowing control over them",
+      "Services related to the public offering of virtual assets",
+      "Custody wallet provider services",
+      "Crypto related services",
+      "Money transferring",
+      "Payment Service Provider",
+      "Foreign exchange dealing",
+      "Issuing or redeeming money orders",
+      "RWA tokenization services",
+      "Factoring and Forfaiting",
+      "Order based brokerage services"
+    ]
+  },
+  "packages": {
+    "title": "License Packages for KFZ",
+    "subtitle": "Choose the package that matches your business model",
+    "items": [
+      {
+        "name": "BASIC PACKAGE",
+        "type": "CRYPTO",
+        "price": "$14,900",
+        "period": "one-time",
+        "highlight": "Most Popular",
+        "features": [
+          "CRYPTO license in KFZ",
+          {
+            "text": "Exchange of digital assets",
+            "bold": true
+          },
+          "Custody and safeguarding services",
+          "AML/KYC framework development",
+          "Full document preparation",
+          "Regulator communication & support"
+        ]
+      },
+      {
+        "name": "EXTENDED PACKAGE",
+        "type": "CRYPTO + PSP",
+        "price": "$22,900",
+        "period": "one-time",
+        "highlight": null,
+        "features": [
+          "CRYPTO + PSP licenses",
+          {
+            "text": "Payment processing services",
+            "bold": true
+          },
+          "Digital asset exchange rights",
+          "E-money issuance support",
+          "Enhanced AML/KYC documentation",
+          "Full document preparation"
+        ]
+      },
+      {
+        "name": "EXTENDED PACKAGE",
+        "type": "CRYPTO + RWA",
+        "price": "$22,900",
+        "period": "one-time",
+        "highlight": null,
+        "features": [
+          "CRYPTO + RWA licenses",
+          {
+            "text": "Real-world asset tokenization",
+            "bold": true
+          },
+          "Digital asset exchange rights",
+          "Token issuance legal framework",
+          "Enhanced AML/KYC documentation",
+          "Full document preparation"
+        ]
+      },
+      {
+        "name": "EXTENDED PACKAGE",
+        "type": "CRYPTO + Factoring & Forfaiting",
+        "price": "$22,900",
+        "period": "one-time",
+        "highlight": null,
+        "features": [
+          "CRYPTO + Factoring & Forfaiting",
+          {
+            "text": "Trade finance activities",
+            "bold": true
+          },
+          "Digital asset exchange rights",
+          "Supply chain finance framework",
+          "Enhanced AML/KYC documentation",
+          "Full document preparation"
+        ]
+      },
+      {
+        "name": "EXTENDED PACKAGE",
+        "type": "CRYPTO + Order Based Brokerage",
+        "price": "$22,900",
+        "period": "one-time",
+        "highlight": null,
+        "features": [
+          "CRYPTO + Order-Based Brokerage",
+          {
+            "text": "Brokerage & trading services",
+            "bold": true
+          },
+          "Digital asset exchange rights",
+          "MTF operation support",
+          "Enhanced AML/KYC documentation",
+          "Full document preparation"
+        ]
+      }
+    ]
+  },
+  "additionalServices": {
+    "title": "Additional Services (Optional)",
+    "subtitle": "Available as add-ons to any package:",
+    "items": [
+      "Nominee director / shareholder services",
+      "Virtual office address in KFZ (AIFC)",
+      "Bank account opening — local and international",
+      "Accounting and bookkeeping services",
+      "Ongoing AML officer support (monthly retainer)",
+      "Annual compliance review and regulatory reporting",
+      "Regulatory change monitoring and advisory",
+      "Legal opinions for investors and counterparties"
+    ],
+    "note": "Additional services are priced individually depending on scope and complexity. Contact us for a customized offer tailored to your needs.",
+    "tableHeaders": [
+      "Service",
+      "Timeframe",
+      "Starting Price"
+    ],
+    "tableRows": [
+      [
+        "Bank account opening",
+        "2–6 weeks",
+        "from $2,000"
+      ],
+      [
+        "Nominee director",
+        "Immediate",
+        "from $3,000 / yr"
+      ],
+      [
+        "AML officer retainer",
+        "Monthly",
+        "from $500 / mo"
+      ],
+      [
+        "Annual compliance review",
+        "Annual",
+        "from $2,500 / yr"
+      ]
+    ]
+  },
+  "taxBenefits": {
+    "title": "Tax Advantages",
+    "subtitle": "KFZ offers significant tax incentives for licensed companies:",
+    "items": [
+      "Zero corporate income tax for up to 50 years",
+      "No capital gains tax on digital asset transactions",
+      "No VAT on services provided to non-residents",
+      "No withholding tax on dividends, interest, and royalties",
+      "Access to Kazakhstan's 60+ double taxation treaties",
+      "No currency control restrictions on inbound or outbound flows",
+      "Full foreign ownership permitted — 100% equity allowed",
+      "Free repatriation of profits and capital at any time"
+    ],
+    "note": "KFZ (Kazakhstan Financial Zone / AIFC) operates under English common law and provides one of the most competitive tax regimes for fintech businesses in Central Asia and the broader CIS region."
+  },
+  "timeline": {
+    "title": "Implementation Timeline",
+    "content": "The typical timeline for obtaining a KFZ crypto license is 2 to 4 months, depending on the license type, completeness of documents submitted, and the regulator's current processing queue. Our team ensures the fastest possible turnaround through proactive document preparation and regular liaison with AFSA. Extended packages combining multiple license types may require an additional 4–8 weeks for parallel processing of each activity authorization.",
+    "steps": [
+      {
+        "step": "01",
+        "label": "Consultation & Analysis",
+        "time": "1–2 weeks"
+      },
+      {
+        "step": "02",
+        "label": "Document Preparation",
+        "time": "3–4 weeks"
+      },
+      {
+        "step": "03",
+        "label": "Submission to AFSA",
+        "time": "1 week"
+      },
+      {
+        "step": "04",
+        "label": "Regulator Review",
+        "time": "6–10 weeks"
+      },
+      {
+        "step": "05",
+        "label": "License Issued",
+        "time": "✓ Done"
+      }
+    ]
+  },
+  "partner": {
+    "title": "Partner Program — $5,000 USD Reward",
+    "content": "Refer a client who successfully obtains a KFZ license through our firm and earn a referral fee of $5,000 USD per successful deal. Our partner program is open to law firms, business consultants, brokers, and individual advisors. There is no cap on the number of referrals you can make. All referrals are tracked transparently under a signed partnership agreement with clearly defined payout terms.",
+    "note": "* Reward is paid upon full settlement of the referred client's invoice. Standard terms and conditions apply. Contact us to sign a partnership agreement."
+  },
+  "faq": {
+    "title": "FAQ",
+    "items": [
+      {
+        "q": "What is KFZ?",
+        "a": "KFZ (Kazakhstan Financial Zone) — also known as AIFC (Astana International Financial Centre) — is a special economic zone in Kazakhstan operating under English common law, regulated by the AFSA (Astana Financial Services Authority). It provides an internationally recognized framework for fintech and digital asset businesses."
+      },
+      {
+        "q": "How long does it take to get a crypto license?",
+        "a": "The standard timeline is 2–4 months for a CRYPTO license. Extended packages with additional license types may take 3–5 months. We provide a realistic, project-specific timeline after reviewing your business model and document readiness."
+      },
+      {
+        "q": "What is the minimum capital requirement?",
+        "a": "Minimum capital varies by license type: $50,000 for CRYPTO, $100,000 for PSP and RWA, $75,000 for Factoring and Brokerage licenses. Capital must be held in a bank account and confirmed at the time of application."
+      },
+      {
+        "q": "Do I need to be physically present in Kazakhstan?",
+        "a": "No physical presence is required during the application process. However, the licensed company must maintain a registered address in KFZ and appoint at least one director or compliance officer who is reachable by the regulator."
+      },
+      {
+        "q": "Can a foreign national own a KFZ company?",
+        "a": "Yes. 100% foreign ownership is fully permitted. There are no restrictions on the nationality of shareholders, directors, or beneficial owners."
+      },
+      {
+        "q": "What documents are required for the application?",
+        "a": "Core documents include: a detailed business plan, AML/KYC policy, constitutional documents, identification of UBOs and directors, a description of IT systems and security, and evidence of required capital. We prepare and review all documents as part of our service."
+      },
+      {
+        "q": "Is a KFZ license internationally recognized?",
+        "a": "Yes. KFZ licenses are recognized across the CIS region and Central Asia, and increasingly in Europe and the Middle East. Kazakhstan has financial cooperation agreements with multiple jurisdictions and AFSA is an IOSCO-aligned regulator."
+      },
+      {
+        "q": "What ongoing compliance is required after licensing?",
+        "a": "Licensed companies must submit annual reports to AFSA, maintain active AML/KYC procedures, appoint a Money Laundering Reporting Officer (MLRO), and meet ongoing capital requirements. We offer post-license compliance support packages."
+      }
+    ]
+  },
+  "licenseDifferences": {
+    "title": "Difference Between License Types",
+    "subtitle": "Understanding what each license type permits",
+    "items": [
+      {
+        "q": "What does a CRYPTO license permit?",
+        "a": "A CRYPTO license allows a company to operate a digital asset exchange (buy/sell/swap), provide custody and safeguarding of digital assets, and manage digital asset wallets. It is the foundational license for any crypto business in KFZ."
+      },
+      {
+        "q": "What does a PSP license add?",
+        "a": "A PSP (Payment Service Provider) license permits payment processing services, issuance of electronic money, and facilitation of transfers between accounts. Combined with CRYPTO, it covers full crypto-to-fiat payment ecosystems."
+      },
+      {
+        "q": "What does an RWA license cover?",
+        "a": "An RWA (Real-World Assets) license enables the tokenization and trading of real-world assets — real estate, commodities, bonds, and other securities — on blockchain infrastructure within a regulated framework."
+      },
+      {
+        "q": "What is Factoring & Forfaiting in the KFZ context?",
+        "a": "This license covers trade finance activities including purchasing receivables (factoring) and forfaiting international trade claims. It allows fintech companies to offer supply chain finance solutions through digital platforms."
+      },
+      {
+        "q": "What does Order-Based Brokerage allow?",
+        "a": "This license permits operating an order-matching brokerage for digital assets — acting as an intermediary that routes buy and sell orders from clients to markets. Suitable for platforms operating like a regulated crypto brokerage."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Brief Comparison",
+    "subtitle": "CRYPTO vs CRYPTO + PSP — key criteria at a glance",
+    "headers": [
+      "Criterion",
+      "CRYPTO",
+      "CRYPTO + PSP"
+    ],
+    "rows": [
+      [
+        "License Type",
+        "Single",
+        "Combined"
+      ],
+      [
+        "Core Activity",
+        "Exchange & custody",
+        "Exchange + payments"
+      ],
+      [
+        "Payment Processing",
+        "✗",
+        "✓"
+      ],
+      [
+        "Fiat Operations",
+        "Limited",
+        "Full"
+      ],
+      [
+        "E-money Issuance",
+        "✗",
+        "✓"
+      ],
+      [
+        "Min. Capital",
+        "$50,000",
+        "$150,000"
+      ],
+      [
+        "Processing Time",
+        "2–3 months",
+        "3–5 months"
+      ],
+      [
+        "Annual Fee",
+        "$5,000",
+        "$13,000"
+      ],
+      [
+        "AML Requirements",
+        "Standard",
+        "Enhanced"
+      ],
+      [
+        "Target Clients",
+        "Crypto-native businesses",
+        "Payment platforms"
+      ],
+      [
+        "Bank Integration",
+        "Optional",
+        "Required"
+      ],
+      [
+        "SWIFT Access",
+        "Optional",
+        "Recommended"
+      ],
+      [
+        "Compliance Load",
+        "Medium",
+        "High"
+      ],
+      [
+        "Reporting Frequency",
+        "Annual",
+        "Quarterly"
+      ],
+      [
+        "Best For",
+        "Exchanges, custodians",
+        "Crypto + fiat gateways"
+      ],
+      [
+        "AFSA Approval Rate",
+        "High",
+        "High"
+      ]
+    ]
+  },
+  "moreDetails": {
+    "title": "More Details",
+    "content": "The KFZ (AIFC) provides a robust regulatory framework specifically designed for digital assets and fintech businesses. Established under the Astana Hub initiative, AFSA (Astana Financial Services Authority) acts as the independent regulator and issues licenses based on English common law standards — giving international investors a familiar and predictable legal environment.\n\nThe KFZ framework operates as an isolated jurisdiction, meaning English common law applies within the financial zone separately from Kazakhstani civil law. Companies licensed in KFZ gain access to the broader Kazakhstan market, which has been actively positioning itself as a crypto-friendly jurisdiction since 2020 and is one of the top global hubs for digital asset infrastructure.\n\nOur team has accumulated practical experience working directly with AFSA and understands the nuances of the application process, including common grounds for rejection and how to structure business models for the highest approval probability. We have successfully supported clients from over 20 countries."
+  },
+  "fizLicense": {
+    "title": "License / Authorization in FIZ",
+    "content": "FIZ (Financial and Investment Zone) licensing refers to the broader category of financial authorizations available within Kazakhstan's special economic zones, including the AIFC/KFZ framework.\n\nA KFZ license is a formal authorization issued by AFSA granting a company the legal right to conduct specific regulated financial activities within the zone. The license is issued to the registered legal entity, not to individuals.\n\nAuthorization in FIZ implies that the company not only holds the license but is also operationally active and meets the ongoing compliance standards set by the regulator — including maintaining required capital levels, filing periodic reports, and undergoing compliance reviews.\n\nThis distinction is important for investors and counterparties: a licensed entity has passed initial regulatory scrutiny, while an authorized entity demonstrates ongoing compliance. Both statuses are publicly listed in the AFSA register, providing full transparency to the market."
+  },
+  "whichToChoose": {
+    "title": "Which License to Choose?",
+    "subtitle": "Match your license to your core business activity:",
+    "blocks": [
+      {
+        "title": "Choose CRYPTO if you:",
+        "items": [
+          "Operate or plan to launch a cryptocurrency exchange",
+          "Provide custodial wallet or asset safeguarding services",
+          "Need to legally hold client digital assets",
+          "Build a crypto-native product without fiat payment rails",
+          "Want the fastest path to licensing at the lowest capital requirement"
+        ]
+      },
+      {
+        "title": "Choose an Extended Package if you:",
+        "items": [
+          "Process fiat payments alongside crypto  →  CRYPTO + PSP",
+          "Tokenize real estate or commodities  →  CRYPTO + RWA",
+          "Offer supply chain or trade finance solutions  →  CRYPTO + Factoring",
+          "Operate an order-based brokerage or trading desk  →  CRYPTO + Brokerage",
+          "Anticipate expanding into multiple regulated activity areas"
+        ]
+      }
+    ],
+    "cta": "Not sure? Book a free consultation"
+  },
+  "contactForm": {
+    "title": "Get a Consultation",
+    "subtitle": "Fill in the form and our team will get back to you within 24 hours.",
+    "fields": {
+      "name": {
+        "label": "Name",
+        "placeholder": "Your full name",
+        "required": true
+      },
+      "email": {
+        "label": "Email",
+        "placeholder": "you@company.com",
+        "required": true
+      },
+      "messenger": {
+        "label": "Telegram / WhatsApp",
+        "placeholder": "@username or +1234567890",
+        "required": true
+      },
+      "website": {
+        "label": "Company Website",
+        "placeholder": "https://yourcompany.com",
+        "required": false
+      },
+      "activity": {
+        "label": "Activity Type",
+        "placeholder": "Select activity type",
+        "required": false,
+        "options": [
+          "Crypto Exchange",
+          "Payment Processing (PSP)",
+          "Real-World Asset Tokenization (RWA)",
+          "Factoring & Forfaiting",
+          "Order-Based Brokerage",
+          "Other"
+        ]
+      },
+      "pkg": {
+        "label": "Package of Interest",
+        "placeholder": "Select a package",
+        "required": false,
+        "options": [
+          "BASIC: CRYPTO",
+          "EXTENDED: CRYPTO + PSP",
+          "EXTENDED: CRYPTO + RWA",
+          "EXTENDED: CRYPTO + Factoring & Forfaiting",
+          "EXTENDED: CRYPTO + Order Based Brokerage",
+          "Not sure yet"
+        ]
+      },
+      "message": {
+        "label": "Message",
+        "placeholder": "Tell us briefly about your project or question...",
+        "required": false
+      }
+    },
+    "submit": "Send Request",
+    "sending": "Sending…",
+    "success": {
+      "title": "Request sent!",
+      "text": "Thank you — we'll reach out within 24 hours."
+    },
+    "requiredNote": "* Required fields"
+  },
+  "footer": {
+    "copyright": "© {year} KFZ Crypto License. All rights reserved.",
+    "contacts": "Contacts",
+    "phone": "+7 (700) 000-0000",
+    "email": "info@kfzlicense.com",
+    "address": "AIFC, Astana, Kazakhstan",
+    "links": {
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service"
+    }
+  }
+}
