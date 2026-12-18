@@ -1,4 +1,4 @@
-name: Deploy Nuxt 4 to GitHub Pages
+name: Deploy site 1 (Nuxt 4) and site 2 (React) to GitHub Pages 
 
 on:
   push:
@@ -38,7 +38,18 @@ jobs:
       - name: Build Nuxt
         run: npx nuxt build --preset github_pages
         env:
-          NUXT_APP_BASE_URL: /licenses-site-proto/
+          NUXT_APP_BASE_URL: /licenses-site-proto/1/
+
+      - name: Prepare GitHub Pages
+        run: |
+          mkdir -p ../dist/1
+          cp -a .output/public/. ../dist/1/
+          touch ../dist/.nojekyll
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: ./dist
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v4

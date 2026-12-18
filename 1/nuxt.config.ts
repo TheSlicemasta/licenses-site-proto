@@ -4,7 +4,8 @@ export default defineNuxtConfig({
   css: ['~/assets/css/main.css'],
 
   app: {
-    baseURL: process.env.NUXT_APP_BASE_URL || '/',
+    // baseURL: process.env.NUXT_APP_BASE_URL || '/',
+    baseURL: '/licenses-site-proto/1/',
     head: {
       link: [{ rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
       meta: [
