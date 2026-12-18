@@ -1,4 +1,4 @@
-name: Deploy site 1 (Nuxt 4) and site 2 (React) to GitHub Pages 
+name: Deploy Nuxt and React to GitHub Pages
 
 on:
   push:
@@ -19,42 +19,53 @@ jobs:
   build:
     runs-on: ubuntu-latest
 
-    defaults:
-      run:
-        working-directory: ./1
-
     steps:
+      # 1. Checkout
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      # 2. Setup Node
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: '22'
 
-      - name: Install dependencies
+      # 3. Build Nuxt 4
+      - name: Install Nuxt dependencies
+        working-directory: ./1
         run: npm install
 
-      - name: Build Nuxt
+      - name: Build Nuxt 4
+        working-directory: ./1
         run: npx nuxt build --preset github_pages
         env:
           NUXT_APP_BASE_URL: /licenses-site-proto/1/
 
+      # 4. Build React
+      - name: Install React dependencies
+        working-directory: ./2
+        run: npm install
+
+      - name: Build React
+        working-directory: ./2
+        run: npm run build
+
+      # 5. Prepare deployment
       - name: Prepare GitHub Pages
         run: |
-          mkdir -p ../dist/1
-          cp -a .output/public/. ../dist/1/
-          touch ../dist/.nojekyll
+          mkdir -p dist/1
+          mkdir -p dist/2
 
+          cp -a 1/.output/public/. dist/1/
+          cp -a 2/dist/. dist/2/
+
+          touch dist/.nojekyll
+
+      # 6. Upload both sites
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v4
         with:
           path: ./dist
-
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v4
-        with:
-          path: ./1/.output/public
 
   deploy:
     runs-on: ubuntu-latest
